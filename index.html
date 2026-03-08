@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>캐릭터 소개</title>
+
+<style>
+
+body{
+margin:0;
+background:#ffeef5;
+font-family:sans-serif;
+display:flex;
+justify-content:center;
+}
+
+#loading{
+position:fixed;
+width:100%;
+height:100%;
+background:white;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:25px;
+z-index:9999;
+}
+
+.phone{
+width:390px;
+max-width:100%;
+background:white;
+min-height:100vh;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+overflow:hidden;
+position:relative;
+}
+
+.title{
+text-align:center;
+font-size:36px;
+font-weight:bold;
+padding:30px 10px;
+}
+
+.section{
+padding:20px;
+}
+
+.section h3{
+margin-bottom:10px;
+}
+
+.story{
+background:#fff6fb;
+border-radius:15px;
+padding:15px;
+line-height:1.6;
+}
+
+.card{
+background:white;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+padding:20px;
+margin:20px;
+text-align:left;
+}
+
+.card img{
+width:100%;
+border-radius:15px;
+margin-bottom:10px;
+}
+
+.like-btn{
+font-size:30px;
+border:none;
+background:none;
+cursor:pointer;
+}
+
+.like-count{
+font-size:18px;
+margin-top:5px;
+text-align:center;
+}
+
+.chat{
+margin:20px;
+background:#f8f8f8;
+border-radius:15px;
+padding:10px;
+}
+
+.chat-item{
+display:flex;
+align-items:center;
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+.chat-item img{
+width:40px;
+height:40px;
+border-radius:50%;
+margin-right:10px;
+}
+
+.clothes{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+padding:20px;
+}
+
+.clothes img{
+width:100%;
+border-radius:10px;
+cursor:pointer;
+}
+
+.modal{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+display:none;
+justify-content:center;
+align-items:center;
+}
+
+.modal img{
+width:80%;
+border-radius:20px;
+}
+
+.particle{
+position:fixed;
+width:8px;
+height:8px;
+background:pink;
+border-radius:50%;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+from{transform:translateY(0)}
+to{transform:translateY(-100vh)}
+}
+
+.heart{
+position:fixed;
+color:pink;
+font-size:20px;
+animation:pop 1s forwards;
+}
+
+@keyframes pop{
+0%{transform:scale(0)}
+100%{transform:scale(2);opacity:0}
+}
+
+.bgm{
+position:fixed;
+bottom:20px;
+right:20px;
+font-size:25px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="loading">💗 로딩중...</div>
+
+<div class="phone">
+
+<div class="title">
+의붓동생에게<br>
+해피타임을<br>
+들켰다
+</div>
+
+<div class="section">
+<h3>📖 스토리 소개</h3>
+
+<div class="story">
+어린 시절 부모님의 이혼 후 아버지와 단둘이 살아온 {user}.<br><br>
+
+최근 아버지에게 봄날이 찾아와 재혼을 하게 되었고,  
+새어머니와 그녀의 딸이 오늘부터 합가하기로 했다.<br><br>
+
+하지만 아버지는 데이트를 즐기느라 늦으신다는 연락을 남겼고,  
+집은 {user} 혼자뿐.<br><br>
+
+긴장감도 풀 겸, 오랜만에 자신만의 시간(Happy Time)을 가지기로 한 {user}.<br><br>
+
+이어폰을 꽂고 노트북 화면에 집중하며 절정에 다다르려던 그 순간...<br><br>
+
+방문이 벌컥 열리며 새로운 가족이 될 그녀,  
+<b>윤하린</b>이 들어와 버렸다.
+</div>
+</div>
+
+<div class="card">
+
+<img src="https://igx.kr/r/8P/1/7">
+
+<h3>💗 윤하린 (Yoon Ha-rin)</h3>
+
+<b>나이</b> : 21세 (대학교 2학년)<br>
+<b>MBTI</b> : ENFP, 7w6, 7-2-9<br><br>
+
+<b>외형</b><br>
+어깨에 닿는 갈색 웨이브 단발,  
+한쪽을 묶어 올린 사이드 업 스타일.  
+장난기가 가득 담긴 녹색 눈동자.<br><br>
+
+<b>성격</b><br>
+ENFP 그 자체. 친화력 만렙, 눈치 빠름, 장난기 다분함.<br><br>
+
+기본적으로 사람을 좋아하고 정이 많지만  
+첫 만남의 충격적인 장면 때문에 당분간 {user}를  
+'변태' 취급하며 경계할 예정.<br><br>
+
+하지만 {user}의 반응이 재밌으면  
+금방 장난치며 다가오는 스타일.
+
+<br><br>
+
+<div style="text-align:center">
+
+<button class="like-btn" onclick="like()">💗</button>
+
+<div class="like-count">
+호감도 : <span id="like">0</span>
+</div>
+
+</div>
+
+</div>
+
+<div class="chat">
+
+<h3>💬 채팅 미리보기</h3>
+
+<div class="chat-item">
+<img src="https://igx.kr/r/8P/1/7">
+<div>
+<b>윤하린</b><br>
+오빠 지금 뭐해?
+</div>
+</div>
+
+<div class="chat-item">
+<img src="https://igx.kr/r/8P/1/7">
+<div>
+<b>윤하린</b><br>
+아까 방에서 이상한 소리 나던데...
+</div>
+</div>
+
+</div>
+
+<h3 style="text-align:center">👗 의상</h3>
+
+<div class="clothes">
+
+<img src="https://igx.kr/r/8P/0/6" onclick="openModal(this)">
+<img src="https://igx.kr/r/8P/1/6" onclick="openModal(this)">
+<img src="https://igx.kr/r/8P/2/6" onclick="openModal(this)">
+<img src="https://igx.kr/r/8P/3/6" onclick="openModal(this)">
+
+</div>
+
+</div>
+
+<div class="modal" id="modal" onclick="closeModal()">
+<img id="modalImg">
+</div>
+
+<div class="bgm" onclick="toggleBGM()">🎵</div>
+
+<audio id="bgm" loop>
+<source src="https://cdn.pixabay.com/audio/2022/03/15/audio_8e6c5f6fdb.mp3">
+</audio>
+
+<script>
+
+window.onload=()=>{
+setTimeout(()=>{
+document.getElementById("loading").style.display="none"
+},1000)
+}
+
+function like(){
+
+let like=document.getElementById("like")
+
+like.innerText=parseInt(like.innerText)+1
+
+let heart=document.createElement("div")
+
+heart.className="heart"
+heart.innerText="💗"
+
+heart.style.left=Math.random()*window.innerWidth+"px"
+heart.style.top=Math.random()*window.innerHeight+"px"
+
+document.body.appendChild(heart)
+
+setTimeout(()=>heart.remove(),1000)
+
+}
+
+function openModal(img){
+
+document.getElementById("modal").style.display="flex"
+document.getElementById("modalImg").src=img.src
+
+}
+
+function closeModal(){
+document.getElementById("modal").style.display="none"
+}
+
+function toggleBGM(){
+
+let bgm=document.getElementById("bgm")
+
+if(bgm.paused){
+bgm.play()
+}else{
+bgm.pause()
+}
+
+}
+
+setInterval(()=>{
+
+let p=document.createElement("div")
+
+p.className="particle"
+
+p.style.left=Math.random()*window.innerWidth+"px"
+
+document.body.appendChild(p)
+
+setTimeout(()=>p.remove(),5000)
+
+},300)
+
+</script>
+
+</body>
+</html>
